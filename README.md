@@ -1,2 +1,4 @@
-# easings
-Clean implementation of https://easings.net
+# Easings
+
+Clean implementation of [easings](https://easings.net) functions.
+
